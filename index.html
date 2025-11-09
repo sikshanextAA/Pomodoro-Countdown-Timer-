@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pomodoro Timer</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <div class="timer-container">
+        <div class="mode-buttons">
+            <button class="mode-btn active" data-mode="pomodoro" data-time="25">Pomodoro</button>
+            <button class="mode-btn" data-mode="short-break" data-time="5">Short Break</button>
+            <button class="mode-btn" data-mode="long-break" data-time="15">Long Break</button>
+        </div>
+
+        <div class="timer-display">
+            <svg class="progress-ring" width="220" height="220">
+                <circle class="progress-ring__bg" r="100" cx="110" cy="110" />
+                <circle id="progress-ring-fg" class="progress-ring__fg" r="100" cx="110" cy="110" />
+            </svg>
+            <span id="time-display">25:00</span>
+        </div>
+
+        <div class="controls">
+            <button id="start-btn">Start</button>
+            <button id="pause-btn">Pause</button>
+            <button id="reset-btn">Reset</button>
+        </div>
+    </div>
+
+    <!-- Audio element for the alarm sound -->
+    <audio id="alarm-sound" src="https://www.soundjay.com/buttons/sounds/button-1.mp3" preload="auto"></audio>
+
+    <script src="script.js" defer></script>
+</body>
+</html>
